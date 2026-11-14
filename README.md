@@ -1,6 +1,1 @@
-Hello ,, i am Roman . i go by he/him . 
-my main fandom is R&M and TF2 . 
-i am in other fandoms too just not into them . 
-im shy at interacting ,
-but if you talk to me first i talk to you then .
-i dont bite i am really friendly so be my friends you can always be c+h too . 
+<img width="500" height="281" alt="4d89bd8081ec3cb0739d4ddd6335380a" src="https://github.com/user-attachments/assets/10c61e3d-f42c-46f4-a91c-8ce077e3bbf7" />
